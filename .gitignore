@@ -1,0 +1,11 @@
+# Dependencias
+node_modules/
+
+# Entorno local
+.env
+
+# Archivos de caché y temporales
+.wwebjs_cache/
+
+# Carpetas de compilación
+dist/
